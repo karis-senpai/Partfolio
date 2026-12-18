@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="4520" height="1040" viewBox="0 0 4520 1040">
+  <defs>
+    <style>
+      .cream{fill:#F3ECE2}.sand{fill:#E7D8C3}.tan{fill:#C6B7A2}.wine{fill:#6A2931}.bordeaux{fill:#531B24}.ink{fill:#2B1718}.white{fill:#F3ECE2}
+      .line{stroke:#531B24;stroke-width:2;fill:none}.line-light{stroke:#C6B7A2;stroke-width:1.5;fill:none}.line-dark{stroke:#F3ECE2;stroke-width:1.5;fill:none}
+      .sans{font-family:Arial,sans-serif;fill:#2B1718}.serif{font-family:Georgia,serif;fill:#531B24}.small{font-family:Arial,sans-serif;font-size:12px;letter-spacing:2.5px;fill:#6A2931}.small-light{font-family:Arial,sans-serif;font-size:12px;letter-spacing:2px;fill:#E7D8C3}
+    </style>
+    <clipPath id="portraitHome"><path d="M1018 142h310v520h-310z"/></clipPath>
+    <clipPath id="portraitAbout"><path d="M795 154h535v590H795z"/></clipPath>
+    <clipPath id="project1"><rect x="88" y="373" width="385" height="210" rx="3"/></clipPath>
+    <clipPath id="project2"><rect x="528" y="373" width="385" height="210" rx="3"/></clipPath>
+    <clipPath id="project3"><rect x="968" y="373" width="385" height="210" rx="3"/></clipPath>
+  </defs>
+  <!-- Three editable 1440 x 900 concept frames, arranged side by side for Figma import. -->
+  <g id="01-home" transform="translate(0 0)">
+    <rect class="cream" width="1440" height="900"/>
+    <rect class="bordeaux" x="1018" y="142" width="310" height="520" rx="155"/>
+    <image x="1000" y="133" width="360" height="540" preserveAspectRatio="xMidYMid slice" clip-path="url(#portraitHome)" xlink:href="Image.png" href="Image.png"/>
+    <path d="M70 56H1370" class="line"/>
+    <text class="small" x="70" y="39">DANIAL — PORTFOLIO</text>
+    <text class="small" x="1370" y="39" text-anchor="end">RU　/　EN</text>
+    <text class="small" x="84" y="179">ПОРТФОЛИО / КАЗАХСТАН</text>
+    <text class="serif" x="74" y="356" font-size="142" letter-spacing="-8">Даниал</text>
+    <path d="M82 391h150" class="line"/>
+    <text class="sans" x="84" y="451" font-size="27">Привет! Я Даниал.</text>
+    <text class="sans" x="84" y="493" font-size="20" opacity=".76">Учусь и создаю собственные проекты.</text>
+    <text class="sans" x="84" y="523" font-size="20" opacity=".76">Изучаю технологии и помогаю миру.</text>
+    <rect x="84" y="580" width="190" height="52" rx="26" class="wine"/>
+    <text class="white" x="179" y="612" font-family="Arial,sans-serif" font-size="14" letter-spacing="1" text-anchor="middle">СМОТРЕТЬ РАБОТЫ ↗</text>
+    <circle cx="1186" cy="169" r="20" class="sand"/><path d="M1178 169h16m-8-8v16" class="line"/>
+    <text class="small" x="70" y="758">МАШИННОЕ ОБУЧЕНИЕ · ЭЛЕКТРОНИКА</text>
+    <text class="small" x="1138" y="758" text-anchor="end">СОЦСЕТИ</text>
+    <circle cx="1190" cy="753" r="17" fill="none" stroke="#6A2931" stroke-width="2"/><text x="1190" y="758" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#6A2931">TG</text>
+    <rect x="1224" y="736" width="34" height="34" rx="9" fill="none" stroke="#6A2931" stroke-width="2"/><circle cx="1241" cy="753" r="7" fill="none" stroke="#6A2931" stroke-width="2"/><circle cx="1252" cy="743" r="2" fill="#6A2931"/>
+    <text class="small" x="1370" y="758" text-anchor="end">RU / EN</text>
+    <path d="M70 792H1370" class="line"/>
+    <text class="small" x="70" y="831">ПОРТФОЛИО DANIAL</text>
+    <text class="small" x="1370" y="831" text-anchor="end">01 / 03</text>
+  </g>
+  <g id="02-about" transform="translate(1540 0)">
+    <rect class="sand" width="1440" height="900"/>
+    <text class="small" x="90" y="76">02 / ABOUT ME　　RU　/　EN</text>
+    <text class="serif" x="86" y="226" font-size="84" letter-spacing="-4">Немного обо мне</text>
+    <path d="M92 260h132" class="line"/>
+    <text class="sans" x="94" y="329" font-size="25">Я Даниал, учусь и работаю над</text>
+    <text class="sans" x="94" y="367" font-size="25">собственными проектами.</text>
+    <text class="sans" x="94" y="431" font-size="18" opacity=".78">Меня увлекают машинное обучение,</text>
+    <text class="sans" x="94" y="461" font-size="18" opacity=".78">электроника, роботы и создание сайтов.</text>
+    <text class="sans" x="94" y="491" font-size="18" opacity=".78">Хочу заниматься любимым делом,</text>
+    <text class="sans" x="94" y="521" font-size="18" opacity=".78">узнавать новое и помогать миру.</text>
+    <rect x="795" y="154" width="535" height="590" rx="4" class="bordeaux"/>
+    <image x="775" y="139" width="575" height="615" preserveAspectRatio="xMidYMid slice" clip-path="url(#portraitAbout)" xlink:href="Image.png" href="Image.png"/>
+    <rect x="805" y="164" width="515" height="570" rx="2" fill="none" stroke="#F3ECE2" stroke-opacity=".7" stroke-width="1.5"/>
+    <rect x="94" y="556" width="230" height="98" rx="3" class="cream"/>
+    <text class="serif" x="116" y="603" font-size="32">Интерес</text>
+    <text class="small" x="116" y="632" font-size="10">УЗНАВАТЬ НОВОЕ</text>
+    <rect x="344" y="556" width="230" height="98" rx="3" class="wine"/>
+    <text class="white" x="366" y="603" font-family="Georgia,serif" font-size="32">Польза</text>
+    <text class="small-light" x="366" y="632" font-size="10">ДЕЛАТЬ МИР ЛУЧШЕ</text>
+    <path d="M70 792H1370" class="line"/>
+    <text class="small" x="70" y="831">DANIAL</text>
+    <text class="small" x="1370" y="831" text-anchor="end">02 / 03</text>
+  </g>
+  <g id="03-work" transform="translate(3080 0)">
+    <rect class="cream" width="1440" height="900"/>
+    <text class="small" x="90" y="76">03 / НАВЫКИ И ПРОЕКТЫ　　RU　/　EN</text>
+    <text class="serif" x="88" y="192" font-size="78" letter-spacing="-3">Учусь, пробую, создаю.</text>
+    <text class="sans" x="92" y="237" font-size="19" opacity=".72">Мои направления и каталог проектов.</text>
+    <g>
+      <rect x="88" y="278" width="385" height="340" rx="4" class="sand"/>
+      <rect x="528" y="278" width="385" height="340" rx="4" class="bordeaux"/>
+      <rect x="968" y="278" width="385" height="340" rx="4" class="tan"/>
+      <g clip-path="url(#project1)">
+        <rect x="88" y="373" width="385" height="210" fill="#E7D8C3"/>
+        <g stroke="#6A2931" stroke-width="2" fill="none" opacity=".8"><path d="M151 481L230 423 309 482 393 419M151 481l78 49 80-48 84 45"/><circle cx="151" cy="481" r="12" fill="#F3ECE2"/><circle cx="230" cy="423" r="12" fill="#F3ECE2"/><circle cx="309" cy="482" r="12" fill="#F3ECE2"/><circle cx="393" cy="419" r="12" fill="#F3ECE2"/><circle cx="230" cy="530" r="12" fill="#F3ECE2"/><circle cx="393" cy="528" r="12" fill="#F3ECE2"/></g>
+        <text class="small" x="280" y="567" text-anchor="middle" font-size="10">DATA · MODEL · IDEAS</text>
+      </g>
+      <g clip-path="url(#project2)">
+        <rect x="528" y="373" width="385" height="210" fill="#6A2931"/>
+        <g fill="none" stroke="#E7D8C3" stroke-width="3"><rect x="654" y="415" width="132" height="112" rx="8"/><path d="M672 400v15m24-15v15m24-15v15m24-15v15m24-15v15m24-15v15M672 527v15m24-15v15m24-15v15m24-15v15m24-15v15m24-15v15M638 437h16m-16 26h16m-16 26h16m132-52h16m-16 26h16m-16 26h16"/></g>
+        <circle cx="720" cy="471" r="23" fill="#E7D8C3"/><text x="720" y="478" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#531B24">ESP</text>
+        <path d="M590 557h260" stroke="#C6B7A2" stroke-width="2" stroke-dasharray="5 8"/>
+      </g>
+      <g clip-path="url(#project3)">
+        <rect x="968" y="373" width="385" height="210" fill="#C6B7A2"/>
+        <rect x="1032" y="403" width="256" height="145" rx="7" fill="#F3ECE2" stroke="#531B24" stroke-width="2"/>
+        <path d="M1032 430h256" stroke="#531B24" stroke-width="2"/><circle cx="1050" cy="416" r="4" fill="#6A2931"/><circle cx="1065" cy="416" r="4" fill="#6A2931"/><circle cx="1080" cy="416" r="4" fill="#6A2931"/>
+        <rect x="1052" y="450" width="90" height="12" rx="6" fill="#6A2931"/><rect x="1052" y="473" width="210" height="6" rx="3" fill="#C6B7A2"/><rect x="1052" y="488" width="185" height="6" rx="3" fill="#C6B7A2"/><rect x="1052" y="509" width="74" height="22" rx="11" fill="#531B24"/>
+      </g>
+      <text class="small" x="108" y="315" font-size="10">НАПРАВЛЕНИЕ 01</text>
+      <text class="small-light" x="548" y="315" font-size="10">НАПРАВЛЕНИЕ 02</text>
+      <text class="small" x="988" y="315" font-size="10">НАПРАВЛЕНИЕ 03</text>
+      <text class="serif" x="108" y="601" font-size="25">Машинное обучение</text>
+      <text class="white" x="548" y="601" font-family="Georgia,serif" font-size="25">Электроника и роботы</text>
+      <text class="serif" x="988" y="601" font-size="25">Веб и игры</text>
+    </g>
+    <text class="small" x="92" y="666">ТЕХНОЛОГИИ</text>
+    <g font-family="Arial,sans-serif" font-size="14" fill="#531B24">
+      <rect x="200" y="640" width="118" height="42" rx="21" fill="#E7D8C3"/><text x="259" y="667" text-anchor="middle">PYTHON</text>
+      <rect x="332" y="640" width="122" height="42" rx="21" fill="#E7D8C3"/><text x="393" y="667" text-anchor="middle">DJANGO</text>
+      <rect x="468" y="640" width="100" height="42" rx="21" fill="#E7D8C3"/><text x="518" y="667" text-anchor="middle">C#</text>
+      <rect x="582" y="640" width="130" height="42" rx="21" fill="#E7D8C3"/><text x="647" y="667" text-anchor="middle">GODOT</text>
+      <rect x="726" y="640" width="152" height="42" rx="21" fill="#E7D8C3"/><text x="802" y="667" text-anchor="middle">LINUX</text>
+      <text class="small" x="918" y="667" font-size="10">ARDUINO · ESP32</text>
+    </g>
+    <text class="small" x="92" y="724">КАТАЛОГ ПРОЕКТОВ</text>
+    <g font-family="Arial,sans-serif" fill="#531B24">
+      <rect x="92" y="741" width="392" height="48" rx="3" fill="#E7D8C3"/><text x="110" y="762" font-size="14">Веб-сайты и Django</text><text x="110" y="779" font-size="10" letter-spacing="1.5">ДОБАВИТЬ ССЫЛКУ</text><text x="458" y="773" font-size="20">↗</text>
+      <rect x="524" y="741" width="392" height="48" rx="3" fill="#E7D8C3"/><text x="542" y="762" font-size="14">Arduino, ESP32 и роботы</text><text x="542" y="779" font-size="10" letter-spacing="1.5">ДОБАВИТЬ ССЫЛКУ</text><text x="890" y="773" font-size="20">↗</text>
+      <rect x="956" y="741" width="392" height="48" rx="3" fill="#E7D8C3"/><text x="974" y="762" font-size="14">Игры на Godot и C#</text><text x="974" y="779" font-size="10" letter-spacing="1.5">ДОБАВИТЬ ССЫЛКУ</text><text x="1330" y="773" font-size="20">↗</text>
+    </g>
+    <path d="M70 820H1370" class="line"/>
+    <text class="small" x="70" y="855">DANIAL</text>
+    <text class="small" x="1370" y="855" text-anchor="end">03 / 03</text>
+  </g>
+</svg>
